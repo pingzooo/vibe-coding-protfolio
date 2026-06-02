@@ -32,26 +32,27 @@
 **Chief Executive Officer (CEO)**  
 **2025/10/30 - Present**
 
-Plant-MFC 기술을 바탕으로 2025년 정부지원과제 2건(과기부, 중기부 주관), 2026년 정부지원과제 2건(중기부) 선정되어 수행 중입니다. 현재 LED 점등이 가능한 수치이고, 이를 바탕으로 인도네시아 저전력 지역에 램프를 보급하는 것을 1차 프로젝트로 보고 있습니다.
-
-### FutureLink Labs
-**Chief Operating Officer (COO)**  
-**2020/03/01 - 2022/12/31**
-
-사업 운영 체계를 구축하고 KPI 중심의 성과 관리 시스템을 도입하여 운영 효율성을 크게 향상시켰습니다. 제품 개발팀과 영업팀 간 협업 프로세스를 최적화하여 고객 확보 속도를 높이고 서비스 품질을 개선했습니다.
+Plant-MFC 기술을 바탕으로 
+2025년 창업중심대학 선정(중기부)
+2025년 실험실창업선도대학 선정(과기부)
+2026년 청년창업사관학교 선정(중진공)
+2026년 기후에너지환경부 장관상 수상
+외 다수 수상 이력을 가지고 있습니다.
+현재 LED 점등이 가능한 수치이고, 이를 바탕으로 인도네시아 저전력 지역에 램프를 보급하는 것을 1차 프로젝트로 하고 있습니다.
+프로젝트 명: plant-Lampy project
 
 ### BrightScale Tech
 **Business Development Manager**  
 **2017/01/01 - 2020/02/29**
 
-현재 국내 유일 특허 출원, 관악구 및 강남구 소재 중고등학교에서 교육 키트를 판매하였습니다. 2026년은 인도네시아로 해외 확장을 생각하고 있습니다.
+현재 국내 유일 plant-MFC 특허 출원, 관악구 및 강남구 소재 중고등학교에서 교육 키트를 판매하였습니다. 2026년은 인도네시아로 해외 확장을 준비하고 있습니다.
 
 ---
 
 ## Educations
 
 ### Ph.D Course
-- Degree: Ph.D of Agriculture and Life Sciences
+- Course: Ph.D of Agriculture and Life Sciences
 - University: Seoul national university
 - Major: Green House and Plant Factory
 - Period: 2026/03/01~
